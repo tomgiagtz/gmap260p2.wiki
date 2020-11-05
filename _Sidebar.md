@@ -1,0 +1,2 @@
+[[Home]]
+[[Test second page]]
