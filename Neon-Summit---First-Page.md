@@ -2,7 +2,7 @@
 
 ## _Game Design Document_
 
--- insert character art --
+![Main Character](/images/Main_Character.png)
 
 **The High Concept:** TRON meets Temple Run.
 
